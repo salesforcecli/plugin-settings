@@ -1,3 +1,9 @@
+## [3.0.36](https://github.com/salesforcecli/plugin-settings/compare/3.0.35...3.0.36) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/core from 9.6.0 to 9.6.6 ([70c791c](https://github.com/salesforcecli/plugin-settings/commit/70c791cef56ce3828c8f761246ad75284dded90a))
+
 ## [3.0.35](https://github.com/salesforcecli/plugin-settings/compare/3.0.34...3.0.35) (2026-12-06)
 
 ### Bug Fixes
