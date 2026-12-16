@@ -1,3 +1,9 @@
+## [3.0.38](https://github.com/salesforcecli/plugin-settings/compare/3.0.37...3.0.38) (2026-12-16)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([246ea56](https://github.com/salesforcecli/plugin-settings/commit/246ea5603133a49713093048bab21aa28604dc62))
+
 ## [3.0.37](https://github.com/salesforcecli/plugin-settings/compare/3.0.36...3.0.37) (2026-12-13)
 
 ### Bug Fixes
